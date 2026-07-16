@@ -1503,7 +1503,8 @@ a {
 
 .voice-select select {
   width: 100%;
-  min-width: 11rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .follow-button {
@@ -1929,6 +1930,10 @@ a {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
     align-items: end;
+  }
+
+  .voice-select {
+    grid-column: 1 / -1;
   }
 
   .voice-select select {
