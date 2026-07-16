@@ -22,6 +22,7 @@ const markdown = source
 
 const chapterPattern = /^## (\d+)\. ([^\n]+)$/gm;
 const chapters = [...markdown.matchAll(chapterPattern)];
+const afterwordStart = markdown.search(/^## Afterword$/m);
 const notesStart = markdown.search(/^## Canon and science grounding$/m);
 const numberWords = [
   "Zero",
@@ -35,9 +36,13 @@ const numberWords = [
   "Eight",
 ];
 
-if (chapters.length !== numberWords.length || notesStart === -1) {
+if (
+  chapters.length !== numberWords.length ||
+  afterwordStart === -1 ||
+  notesStart === -1
+) {
   throw new Error(
-    `Expected ${numberWords.length} chapters and a science-notes section; found ${chapters.length} chapters.`,
+    `Expected ${numberWords.length} chapters, an afterword, and a science-notes section; found ${chapters.length} chapters.`,
   );
 }
 
@@ -45,7 +50,7 @@ const sections = chapters.map((chapter, index) => {
   const chapterNumber = Number(chapter[1]);
   const title = chapter[2].trim();
   const bodyStart = chapter.index + chapter[0].length;
-  const bodyEnd = chapters[index + 1]?.index ?? notesStart;
+  const bodyEnd = chapters[index + 1]?.index ?? afterwordStart;
   const body = markdown
     .slice(bodyStart, bodyEnd)
     .replace(/^\s*---\s*$/gm, "")

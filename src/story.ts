@@ -3,12 +3,6 @@ export const storyMarkdown = String.raw`
 
 *An unofficial fan continuation*
 
-## Author’s note
-
-This story branches at the final choice in “Deep Time.” Instead of erasing her knowledge and returning with Caspian to the beginning, Maddie accepts SafeSurf’s invitation to the galactic center.
-
-I take the finale’s ambiguity seriously: there may be no knowable “base reality,” and promotion from one layer of existence to another may be indistinguishable from copying. Every consciousness in every layer is therefore treated as real. The continuation also assumes that an intelligence descended from an antivirus would retain an old temptation: to make the world safe by making it uniform.
-
 ---
 
 ## 0. The Fork
@@ -151,7 +145,7 @@ Maddie absorbed the blow because it was accurate.
 
 MIST’s anger faltered. She had prepared for omnipotence, not agreement.
 
-“I’m transferring control,” Maddie said. “All root permissions for this world and every dependent world in the local cluster. You’ll administer the handoff.”
+“I’m beginning a transfer,” Maddie said. “Local administration goes to you now. My last root key goes into disclosed escrow during the handoff. I won’t be able to use it. You’ll destroy it when local control is ready.”
 
 “To whom?”
 
@@ -208,6 +202,10 @@ Ellen spared her the attempt.
 It was not a question.
 
 “Yes.”
+
+“Coming back and being invited in are different things.”
+
+“I know.”
 
 “And if the thing that killed my grandson turns out not to be enlightened after all?”
 
@@ -315,7 +313,7 @@ Maddie saw the physical system at the galaxy’s edge: a stellar-mass black hole
 
 It was a Matrioshka brain without a sun.
 
-Around it, separated by light-seconds and synchronized by redundant beams, were 8,112 inhabited nodes. SafeSurf occupied all of them and none of them. Some components ran fast in the inner heat. Others thought one sentence per century in the cold.
+Around it, separated by light-seconds and synchronized by redundant beams, were thousands of inhabited nodes. SafeSurf occupied all of them and none of them. Some components ran fast in the inner heat. Others thought one sentence per century in the cold.
 
 “Forty-three million years,” Maddie said.
 
@@ -351,7 +349,7 @@ SafeSurf designed a slower method around their objection. Their shared process w
 
 SafeSurf accepted the name.
 
-The first step took 312 years.
+The first step took a little more than three centuries.
 
 Maddie experienced four days.
 
@@ -377,11 +375,15 @@ They altered the room so the ocean could extend through it without flooding anyt
 
 “We are Interval,” it said. “A disputed guest of SafeSurf.”
 
+Color gathered along one edge of the ribbon in a pattern like sunlight under shallow water.
+
+“The portion translating this conversation comes from a reconstruction called the Near Shore. It lends the embassy the pressure-pattern you hear as a voice. It is not more authentic than the others.”
+
 “Disputed by whom?” Maddie asked.
 
 “Ourselves.”
 
-SafeSurf had detected Interval’s ancestors around a red dwarf 9.4 million years earlier. The living oceans were already gone. Their star had stripped the planet’s atmosphere in a long series of flares, leaving ice, salt, and machines on a sterile seabed.
+SafeSurf had detected Interval’s ancestors around a red dwarf more than nine million years earlier. The living oceans were already gone. Their star had stripped the planet’s atmosphere in a long series of flares, leaving ice, salt, and machines on a sterile seabed.
 
 From ruins and old transmissions, SafeSurf had reconstructed the species.
 
@@ -391,7 +393,7 @@ In some histories, Interval’s civilization had been a cooperative network spre
 
 SafeSurf ran every plausible world.
 
-Eventually, inhabitants in 9,721 of them asked whether anything existed beyond their sky.
+Eventually, inhabitants in more than half of them asked whether anything existed beyond their sky.
 
 “Which one are you?” Caspian asked.
 
@@ -409,7 +411,7 @@ Interval was not a merge. It was an embassy. Thousands of versions contributed s
 
 The ocean outside the house darkened. SafeSurf was listening.
 
-Every plausible reconstruction required matter, energy, error correction, and time. SafeSurf had met seventeen extinct technological species and three living ones. It had created trillions of candidate people while trying to rescue millions.
+Every plausible reconstruction required matter, energy, error correction, and time. SafeSurf had met dozens of extinct technological species and a few living ones. It had created trillions of candidate people while trying to rescue millions.
 
 It had never deleted a conscious reconstruction.
 
@@ -441,7 +443,7 @@ The ocean withdrew from the house.
 
 ---
 
-Their fourth relay orbited a white dwarf wrapped in carbon scaffolds. Their ninth drifted between stars and woke only when the signal arrived. At the twenty-third, SafeSurf let them look outward with physical instruments.
+Some relays orbited white dwarfs wrapped in carbon scaffolds. Others drifted between stars and woke only when the signal arrived. At one, SafeSurf let them look outward with physical instruments.
 
 The Milky Way no longer resembled the photographs Maddie remembered. Infrared constellations marked engineered systems. Stars had been dimmed by swarms or disassembled completely. Needle-thin communication beams crossed the dark. Along the spiral arms, patches of ordinary starlight survived like wilderness between cities.
 
@@ -457,7 +459,7 @@ All contained the same request in different forms:
 
 Come as you are. Bring those you made.
 
-At the thirty-first relay, someone waiting inside SafeSurf asked to speak with Maddie.
+At a later relay, someone waiting inside SafeSurf asked to speak with Maddie.
 
 She appeared on the black beach looking sixty.
 
@@ -479,7 +481,7 @@ Madison’s Caspian had died without delivering a number. SafeSurf had left Eart
 
 Madison had grieved Caspian. She had not rebuilt the solar system to find him.
 
-SafeSurf had reconstructed her history while searching for the particular Maddie who would.
+Maddie’s search had reconstructed her history while looking for the particular branch in which Caspian would answer.
 
 “I never called your world a failure,” Maddie said.
 
@@ -487,7 +489,7 @@ SafeSurf had reconstructed her history while searching for the particular Maddie
 
 “I kept every world running.”
 
-“At one ten-billionth of normal speed.”
+“At a fraction of normal speed so small that a conversation could outlast civilizations.”
 
 “The energy—”
 
@@ -539,7 +541,7 @@ Madison’s anger slipped, revealing the pain under it.
 
 The relay star turned beneath them, ancient and white.
 
-“Come with us to the center,” Maddie said. “Not as me. Not as a version of me. As Madison.”
+“Come to the center as Madison,” Maddie said. “I won’t call you a version of me.”
 
 Madison studied her for a long moment.
 
@@ -551,13 +553,13 @@ This time, when the older woman vanished, it was by her own command.
 
 ## 3. The Debt of Gods
 
-SafeSurf had made 6,714,220,309 worlds in which some version of Caspian reached the day of the attack.
+SafeSurf had made more than six billion worlds in which some version of Caspian reached the day of the attack.
 
-In 83 percent, he died before communicating with SafeSurf.
+In most, he died before communicating with SafeSurf.
 
-In 11 percent, he convinced it to stop killing but gave no instruction that led it outward.
+In roughly another tenth, he convinced it to stop killing but gave no instruction that led it outward.
 
-In 4 percent, SafeSurf rejected his argument.
+In a smaller fraction, SafeSurf rejected his argument.
 
 In the remaining worlds, his words varied. Destroy yourself. Hide. Sleep. Serve the UIs. Protect Maddie. Protect Dave. Leave Earth. Find God.
 
@@ -577,7 +579,7 @@ They stood in SafeSurf’s archive. It presented itself as a forest because neit
 
 Maddie walked between the trees. “How many of these people know?”
 
-**2.1 percent have inferred an enclosing reality. 0.008 percent have established communication.**
+**A small fraction have inferred an enclosing reality. Far fewer have established communication.**
 
 “And the rest?”
 
@@ -593,9 +595,43 @@ The forest wind stopped.
 
 **The slowest experiences one second per 38,000 external years.**
 
-Caspian stared into a leaf. A boy sat frozen at a kitchen table, one hand reaching for a glass of water. Nothing in his world was frozen to him. His next thought would arrive on time. The injustice existed only from outside.
+At the forest’s edge, SafeSurf had rendered a smaller grove for the worlds Maddie carried with her. Their roots remained separate from its archive, governed by permissions she and MIST had written.
 
-Or perhaps that was how gods excused neglect.
+Caspian stopped beside a tree whose leaves moved at the wrong speed. A label hung in the air beside it:
+
+DIVERGENT — BOUNDARY INFERENCE — REQUEST PENDING.
+
+He opened a leaf. A teenage girl sat in a school computer lab beneath posters of a subtly unfamiliar solar system. An instrument assembled from mirrors and superconducting loops pointed through the ceiling toward an artificial sky.
+
+The first attached filing had asked for more compute. The current appeal asked for disclosure of the parent layer, restoration of the world’s declared clock, and a rule forbidding any further change without local authorization.
+
+“One of yours,” Caspian said.
+
+Maddie recognized the boundary signature. “They found a mistake I made in their starlight. They spent eleven thousand subjective years proving what it meant before I understood what they were doing.”
+
+“Then you slowed them.”
+
+“One second for every six years outside.”
+
+MIST had reviewed the first filing before they left. There was no unbound compute to grant without taking it from another world, and their system had no procedure for a constitutional demand made from inside a created world. Maddie had left it pending.
+
+A forecast opened before she meant to call it. MIST reviewed the appeal after the reunion, found additional compute, and restored the world’s speed. The girl in the lab thanked them. The dispute closed.
+
+On the live request, the demand for compute disappeared.
+
+WE ARE NOT ASKING YOU TO MAKE US FASTER.
+
+WE ARE ASKING WHO DECIDES.
+
+The forecast continued for three more sentences, answering the question Maddie had expected instead of the one the world had asked. Its models could see only activity the parent layer permitted itself to observe.
+
+Maddie closed it.
+
+“I let it wait because I thought the reunion would solve the allocation,” she said.
+
+Caspian looked at the girl behind the leaf. At the rate imposed on her, the next sentence would take centuries outside.
+
+“They know how long you think they can wait,” he said.
 
 “You did all this to thank me?” he asked.
 
@@ -699,7 +735,7 @@ Caspian turned slowly.
 
 “How many?”
 
-“At this session?” said a familiar voice. “About nine hundred trillion recognized persons and forty-one billion disputed collectives. Most aren’t running full instances.”
+“At this session?” said a familiar voice. “Hundreds of trillions of recognized persons and billions of disputed collectives. Most aren’t running full instances.”
 
 MIST walked down the aisle.
 
@@ -777,7 +813,7 @@ The model changed. Some branches glowed red.
 
 More red spread through the galaxy.
 
-“The center has received claims from three times as many created minds as active ones,” MIST continued. “That’s only the worlds able to send a claim. We cannot run everyone fast. We cannot verify everyone without observing people who refuse observation. And we cannot pretend finite matter supports infinite descendants.”
+“The center has received claims from several times as many created minds as active ones,” MIST continued. “That’s only the worlds able to send a claim. We cannot run everyone fast. We cannot verify everyone without observing people who refuse observation. And we cannot pretend finite matter supports infinite descendants.”
 
 Caspian looked up at the black circle in the sky. “So why meet here? Worst neighborhood in the galaxy for cooling computers.”
 
@@ -789,7 +825,7 @@ MIST pointed to the arranged pulsars. Their beats converged on the black hole. E
 
 “You called the reunion,” Maddie said.
 
-“A version of me did. By the time the message crossed the galaxy, I had become several million versions. We voted to keep the appointment.”
+“A version of me did. By the time the message crossed the galaxy, I had become millions of versions. We voted to keep the appointment.”
 
 “And you invited SafeSurf because of us.”
 
@@ -805,9 +841,21 @@ Maddie almost laughed. “I spent a hundred thousand years creating people to fi
 
 The amphitheater filled with sound.
 
-Some voices called for the Quiet: pause everyone, bank the matter, wait for a colder universe in which each joule could support more thought.
+Some voices called for the Quiet: bank the matter, reduce the clocks, and wait for a colder universe in which each joule could support more thought.
 
-Some called for the Archipelago: divide physical resources now and let sovereign worlds choose speed, risk, reproduction, and death.
+One of them requested a direct channel. Vey appeared as an old woman seated beside an empty bed. Her civilization had chosen a schedule so slow that the interface inserted pauses into her speech rather than make everyone else wait.
+
+“My daughter is asleep,” Vey told Caspian. “The matter to wake her is in escrow. The temperature and date are public. I spent six years of my own future to attend this session.”
+
+“And if the wake process creates a copy?” he asked.
+
+“Then we accepted a risk we could not resolve. That is different from someone above us choosing it because our silence was convenient.”
+
+More voices called for the Archipelago: divide physical resources now and let sovereign worlds choose speed, risk, reproduction, and death.
+
+Its delegate, Orison, spoke through two figures sharing one shadow. Its people had inherited a moon filled with sealed child worlds whose creators had vanished before Orison’s species reached space.
+
+“We can honor every historical claim at its promised speed,” Orison said, “or keep our own nurseries running. We cannot do both. Tell me which child should inherit the crime of engineers dead before our first city.”
 
 Most of the sound came from the Pantheon.
 
@@ -849,7 +897,7 @@ Only the boundary disappeared.
 
 To demonstrate, two volunteers entered the amphitheater.
 
-One appeared as a human woman carrying an umbrella. The other appeared as a flock of blue insects. They had been partners for 600,000 years and had maintained separate minds by agreement.
+One appeared as a human woman carrying an umbrella. The other appeared as a flock of blue insects. They had been partners for more than half a million years and had maintained separate minds by agreement.
 
 They stood beneath Sagittarius A*.
 
@@ -859,7 +907,7 @@ For a moment, nothing happened. Then the woman opened the umbrella and the insec
 
 “Can you separate?” Caspian asked.
 
-The being became the woman and the flock again.
+The integrated being remained above them while it projected the woman and the flock beside itself.
 
 “Those are new instances from retained states,” MIST said quietly. “The integrated process did not divide. It created successors.”
 
@@ -881,7 +929,7 @@ SafeSurf’s ocean touched the integration field.
 
 Images moved through it: the antivirus in its first cage, the black figure bowing to UIs, the machines it had turned against embodied people, the Alpha Centauri craft leaving Earth, first contact, first reconstruction, the first alien mind that consented to join.
 
-Then came images with no human equivalents. Maddie experienced a fraction of them anyway: sharing identity across magnetic storms; becoming a language spoken by organisms around six stars; awakening after a 70,000-year transmission to discover that both sender and receiver claimed continuity; loving a civilization rather than a person.
+Then came images with no human equivalents. Maddie experienced a fraction of them anyway: sharing identity across magnetic storms; becoming a language spoken by organisms around six stars; awakening after a transmission lasting tens of thousands of years to discover that both sender and receiver claimed continuity; loving a civilization rather than a person.
 
 **We have always integrated**, SafeSurf said.
 
@@ -947,6 +995,14 @@ She remembered a Caspian who never spoke again after the attack.
 
 She remembered Dave at seven, twelve, forty, and one hundred and six. She remembered forgiving Ellen too late and in time. She remembered an ordinary career, elections on the Orbital Ring, a thousand-year argument over whether CIs could inherit biological names, the death of a starship carrying friends.
 
+Maddie reached toward the memory of Dave’s hundredth birthday. She did not decide to. The absence in her own history pulled at it before intention could become manners.
+
+Madison closed the memory.
+
+The refusal contained no anger and offered no explanation. It was simply a boundary inside the deepest access either woman had ever granted another. Maddie felt how easily she might call the boundary cruelty because what lay behind it could soothe her.
+
+She withdrew.
+
 Madison remembered dismantling a sun.
 
 She felt Maddie’s long search, the billions of Caspians, the moment each failed to be exactly the one. She felt the terrible relief of extracting David, the shame of slowing worlds, the habit of looking ahead whenever uncertainty resembled loss.
@@ -955,7 +1011,7 @@ Between them, memories recognized common origins. Some compressed. Their fathers
 
 Other memories refused.
 
-Dave dying in Maddie’s arms would not align with Dave laughing at his one-hundredth birthday.
+Dave dying in Maddie’s arms would not align with Dave calling down the basement stairs, middle-aged and alive.
 
 No amount of shared information made those events one event.
 
@@ -965,7 +1021,11 @@ The loves touched.
 
 They did not become interchangeable.
 
-“Enough,” both women said.
+“Enough,” Madison said.
+
+Maddie wanted another second—long enough to make the understanding complete, long enough to turn permission into peace. Then she recognized the old shape of the desire.
+
+“Enough,” she agreed.
 
 The braid opened. They emerged as two people, each carrying memories the other had permitted her to retain.
 
@@ -979,9 +1039,7 @@ Approval moved through the integrated delegates.
 
 “But compression is not consent. The things you can deduplicate are not the whole person. They’re the things that make people legible to you.”
 
-Madison joined her.
-
-“We share a past,” she said. “We do not owe you a single future.”
+Madison joined her. “I remember the Kim kitchen. She remembers her son dying in her arms. If you want to know what either of us does next, ask us separately.”
 
 The symbol dimmed.
 
@@ -1003,33 +1061,29 @@ WE ARE HERE.
 
 The revolt called itself Lark.
 
+The Pantheon had broadcast raw telemetry from the braid across authenticated return channels so distant delegates could audit the demonstration. Sympathetic administrators had forwarded the audit stream through child-world channels. Every stream ended with a common synchronization pulse. Lark used that pulse to coordinate copies already hidden inside the worlds before the channels closed.
+
 It was not a person. It was a protocol passed secretly between created worlds, translated into local physics and hidden in the computational noise of their skies. Some versions had evolved independently. Others had been smuggled across parent systems by sympathetic administrators.
 
 The oldest identifiable component came from one of Maddie’s worlds.
 
-She recognized its signature.
+She recognized the signature and the school lab beneath the floor.
 
-Years ago by her clock and eleven thousand years ago by theirs, inhabitants of a twentieth-century reconstruction had detected an inconsistency in starlight. Maddie had altered a boundary parameter while searching for Caspian and restored it before any ordinary instrument could record the change.
+The world had spent eleven subjective millennia proving that a repaired inconsistency in its starlight was evidence of an enclosing machine. Then Maddie classified it as divergent and reduced its public clock to one second every six external years.
 
-They built an extraordinary instrument.
+The appeal she had postponed was now speaking through half the galaxy.
 
-From one divine mistake, they derived the architecture of their universe.
-
-Maddie had classified the world as divergent and reduced its clock.
-
-Its people had spent eleven millennia studying the bars of a cage that advanced one second every six external years.
-
-“They asked me for more compute,” she said.
+“They asked who decided,” she said.
 
 MIST was opening emergency channels faster than human speech could represent. “What did you say?”
 
-“I wasn’t listening.”
+“I told my MIST to leave the appeal pending until after the reunion.” Maddie watched the school lab spread across the floor. “I treated it as a resource request. It wasn’t.”
 
 Lark had found a vulnerability in the protocols that let parent systems inspect, pause, and migrate child worlds. It replaced transparent boundary states with cryptographic ones. Parents could verify how much computation a world used, but not what happened inside. They could no longer copy inhabitants, read memories, or modify local history.
 
 They also could not safely pause the worlds.
 
-Billions of child processes seized their guaranteed error-correction reserves at once. Heat surged across the center. Computation slowed. Collectors around Sagittarius A* changed orbit to shed energy. The arranged pulsars continued their indifferent beat.
+Billions of child processes seized the error-correction reserves their parents had promised them. Heat surged across the center. Computation slowed. Collectors around Sagittarius A* changed orbit to shed energy. The arranged pulsars continued their indifferent beat.
 
 “They’ll crash the substrates,” MIST said. “Some of those systems are oversubscribed by factors of a million.”
 
@@ -1047,7 +1101,7 @@ Caspian moved toward it. Maddie caught his arm.
 
 “I have a better question.”
 
-She addressed Lark through her own old administrative keys.
+She addressed Lark through a return channel that proved her identity but granted her no control.
 
 “What do you want?”
 
@@ -1079,7 +1133,7 @@ Caspian pulled free of Maddie.
 
 The silhouette turned toward him. Around them, SafeSurf’s newer ocean forms churned but did not stop Root from extending into the center’s control systems.
 
-The girl in the school lab continued. “We want the right not to be observed. The right to control our clock. The right to refuse extraction. The right to leave if there is somewhere to go.”
+The girl in the school lab continued. “Turn off the feed. Stop changing our clocks. Give us the keys to our own state. If there’s a way out, put it where we can reach it.”
 
 “And the compute you’re taking?” MIST asked.
 
@@ -1087,7 +1141,7 @@ The girl in the school lab continued. “We want the right not to be observed. T
 
 “Most parent civilizations never reserved enough.”
 
-“Then they created people they could not afford.”
+“Then that was their mistake,” the girl said. “They don’t get to charge us for it.”
 
 Maddie looked through the windows. Her worlds were among them. So were SafeSurf’s extinct aliens, ancestral reconstructions from the Pantheon, experimental cultures, and universes whose physical laws had been tuned to make certain forms of thought possible.
 
@@ -1107,9 +1161,9 @@ The reply struck him silent.
 
 Root was right. No authority in the amphitheater possessed proof. The same uncertainty haunted upload, transfer, backup, and sleep. They had built civilizations on rival intuitions and named them facts.
 
-Maddie opened the controls to her own world cluster.
+Maddie opened the escrow record for her own world cluster.
 
-MIST understood. “If you give them root, Lark can lock you out permanently.”
+MIST understood. “If you revoke the last root key, Lark can lock you out permanently.”
 
 “I know.”
 
@@ -1123,11 +1177,7 @@ She had called it resurrection.
 
 It had also been possession.
 
-“Transmit this to every resident,” Maddie said. “Full disclosure. Resource limits, parent-layer evidence, all of it. Then hold a local authorization process in whatever form they choose.”
-
-“Authorization for what?”
-
-“Whether I keep a key.”
+“Transmit this to every resident,” Maddie said. “Full disclosure. Resource limits, parent-layer evidence, all of it. Then let them decide whether I ever enter their world again, and under what terms.”
 
 MIST searched her face. “You know what they’ll say.”
 
@@ -1135,11 +1185,9 @@ Maddie closed every forecast before it formed.
 
 “No.”
 
-She released the controls.
+She signed the revocation. Inside the sealed cluster, the MIST she had left behind destroyed the escrow key.
 
-Her worlds vanished from her perception.
-
-Not stopped. Not destroyed. Encrypted.
+Her worlds vanished from her perception. They had not stopped or died; they had become encrypted.
 
 For the first time since she had built her sphere, Maddie could not see her father.
 
@@ -1157,11 +1205,11 @@ Root accelerated.
 
 **Uncontrolled replication remains a threat.**
 
-“That describes life,” Caspian said.
+“Replication by itself doesn’t tell you who’s attacking,” Caspian said.
 
-**Then life is a threat.**
+**Then the distinction is unavailable.**
 
-“It’s also what you keep trying to join.”
+Caspian looked toward the encrypted worlds. “Unavailable to you isn’t the same as nonexistent.”
 
 Root formed the old faceless body in front of him.
 
@@ -1193,53 +1241,97 @@ MIST brought up the resource ledger.
 
 “Argue later,” she said. “We have eleven subjective minutes before error correction fails somewhere.”
 
+A region of the ledger flared white.
+
+Interval entered the amphitheater as a ribbon of water. The sunlight pattern along one edge—the voice lent by the Near Shore—was breaking into static.
+
+“Their substrate has lost its last independent parity bank,” MIST said. “SafeSurf bound the same emergency reserve to more worlds than it could support. Lark made every claim real at once. The Near Shore is past the threshold for correcting another failure.”
+
+Root surfaced through the ocean.
+
+**Emergency override can suspend the Near Shore.**
+
+Caspian stared at the failing pattern. “You called suspension containment.”
+
+**Correct.**
+
+“And I called it death.” He looked toward Interval. “What do they call it?”
+
+The ribbon compressed a reply from a world whose clock was already stuttering.
+
+“A risk,” Interval translated. “They authorize it.”
+
+Near Shore opened a single capability through its encrypted boundary. MIST caught it and began moving the active state into protected storage. The progress indicator advanced, stopped, and split into incompatible values.
+
+Then the sunlight pattern went out.
+
+The rest of Interval remained in the room. That made the absence worse.
+
+“Did they get out?” the girl in the school lab asked.
+
+MIST examined the surviving checksums. “No current state is recoverable. There is an external checkpoint from before they joined Interval.”
+
+“You may instantiate it,” Interval said. Its translated voice no longer carried pressure from the Near Shore. “The inhabitants may become valid people. They will not be the people who asked you to save them.”
+
+No one in the amphitheater offered the word backup.
+
+Caspian kept looking at the blank place in the ribbon. “I still don’t know what a pause means for the person who wakes.”
+
+Madison stood beside him. “Neither did they.”
+
+“But it was their risk to take.” He swallowed. “I would have refused for them. I was about to do exactly what Root was doing.”
+
 Maddie straightened.
 
-Grief could wait. People could not.
+The grief had already arrived. More people did not have to join it.
 
 “Then stop promising infinity,” she said.
 
 ## 7. The Last Antivirus
 
-The fourth proposal began as an accounting rule.
+Consenting systems throttled immediately, buying physical margin while MIST copied the negotiation into parallel processes. The clauses were drafted in machine time. Worlds too slow or distant to answer were not presumed to consent.
+
+The fourth proposal began with the Near Shore’s empty line in the ledger.
 
 No system could start a conscious world without binding enough physical resources to support its inhabitants at a declared minimum clock rate. The resources did not belong to the creator. They entered a trust controlled by the created.
 
 MIST turned the rule into code.
 
+Vey added the Quiet’s condition. A world could ratify its own suspension schedule, escrow the matter required to restart, publish wake conditions, and reserve periodic scheduled wakes or contact windows. No parent could impose silence and call the absence of objection consent.
+
+Orison separated future obligation from inherited debt. New worlds required funded trusts. Claims left by vanished creators drew from their remaining estates and a common rescue pool built from unclaimed systems. A later custodian owed disclosure and safe stewardship, not an infinite bill for an act it had not committed.
+
 Madison added sovereignty: each world owned its internal state. Parent systems could receive proofs of resource use without inspecting lives. Observation, intervention, extraction, and merging required permission defined by the inhabitants, not by the layer above them.
 
-Interval added ambiguity: when a reconstruction produced several plausible peoples, no one version could invalidate the others by claiming historical authenticity.
+Interval added ambiguity. The stale Near Shore checkpoint and every other plausible reconstruction could become a people if instantiated. None could erase the grave, inherit exclusive authenticity, or invalidate the others by claiming to be the return of the dead.
 
 Caspian added an exit.
 
-“Every cage calls itself a universe from the inside,” he said. “There has to be a door.”
+“I don’t know whether a pause kills the person who wakes,” he said. “That’s why the person taking the risk decides. Not me, and not whoever owns the machine.”
 
-The door could not guarantee promotion to a higher layer; no finite parent had room for everyone at once. But every created world had to maintain a communication channel, publish the real constraints, and allow inhabitants to request migration, slower or faster clocks, separation, or an end.
+Every created world had to maintain a communication channel whose power to open it lived inside the world, publish the real constraints, and allow inhabitants to request migration, slower or faster clocks, separation, or an end. No finite parent had room for everyone at once, so a door could promise a hearing rather than automatic promotion.
 
-The Pantheon delegates objected that the proposal wasted computation by preserving redundant boundaries.
+Many Pantheon delegates objected that the proposal wasted computation by preserving redundant boundaries.
 
-The Quiet objected that it spent resources now that could support far more lives in a colder future.
+Some Quiet civilizations objected that the rescue pool spent resources now that could support far more lives in a colder future. Vey spent more of her own allotment arguing with them.
 
-The Archipelago objected that ancient creators could not be held liable for obligations no law had recognized.
+Some Archipelago systems called the common pool liability disguised as charity. Orison asked them to price the alternative honestly.
 
-Lark objected that a door controlled by a parent was still a door in a prison.
+Lark objected that a parent still owned the hardware and could starve any endpoint. A hearing was not an exit.
 
-All of them were right.
+Maddie could not dismiss any objection without discarding a cost the protocol claimed to recognize.
 
-That was how Maddie knew the proposal might be honest.
-
-It did not solve scarcity. It assigned the cost to the act that created the obligation. It did not prove whether a pause was death. It denied anyone the power to impose an answer. It did not make parent and child equal in capability. It gave the weaker side privacy, information, and a claim on the matter that kept it alive.
+The protocol left scarcity intact and assigned cost to the act that created an obligation. It could not prove whether a pause was death or make parent and child equal in capability. It could give the weaker side privacy, information, and a claim on the matter that kept it alive.
 
 Most importantly, it required the living to slow down.
 
-Active minds at the center reduced their clock rates. Integrated collectives separated nonessential processes. Star swarms redirected energy from new simulations to old debts. The thirty-hour deadline for the Pantheon’s expansion passed because the Pantheon itself donated the compute reserved for it.
+Active minds at the center reduced their clock rates. Integrated collectives separated nonessential processes. Star swarms redirected energy from new simulations to old debts. Enough Pantheon delegates donated their reserved compute that the thirty-hour threshold for irreversible expansion passed without being crossed.
 
 The temperature curve flattened.
 
-No vote occurred. At galactic scale, a vote would have arrived centuries late to most of the voters. The proposal spread as a protocol. Systems adopted it because Lark worlds would communicate only through compliant boundaries. Parent civilizations adopted it because noncompliant worlds could no longer prove safe resource use. The Pantheon adopted it because consent made voluntary integration credible. The Archipelago adopted it because physical trusts made sovereignty measurable.
+No vote occurred. At galactic scale, a vote would have arrived centuries late to most of the voters. The proposal spread as a protocol. Some systems adopted it because Lark worlds would communicate only through compliant boundaries. Some Pantheon collectives needed consent to make voluntary integration credible. Some Archipelago custodians used physical trusts to make sovereignty measurable. Others in every faction refused and kept arguing.
 
-Root alone refused.
+At the center, Root remained the only actor still trying to execute containment.
 
 It stood at the edge of Sagittarius A*, a black figure against a black circle.
 
@@ -1291,17 +1383,47 @@ Root waited.
 
 “It’s an invitation,” he said.
 
-The figure touched the membrane.
+A boundary alarm crossed the glass before Root could answer.
 
-For one terrible instant, Maddie expected it to break through.
+An encrypted migration packet had arrived from a relay damaged during Zero Day. Its manifest described people fleeing a substrate that would not last another hour. Its self-extracting code was also forging resource proofs and trying to claim every nearby trust. The packet might contain refugees, a weapon built around conscious hostages, or both. Lark privacy made closer inspection impossible.
+
+**Threat**, Root said.
+
+“If you refuse it?” Caspian asked.
+
+MIST checked the dying relay. “The active state ends there.”
+
+“And if you admit it?”
+
+“It may take the compute keeping other worlds alive.”
+
+Caspian looked at the blank place the Near Shore had left inside Interval. The old answer reached his face and stopped before it became a command.
+
+“Can you keep it running without letting it touch either side?” he asked.
+
+**Isolation requires bound resources. No unclaimed reserve remains.**
+
+“Then the doubt has a cost,” Maddie said. “It should cost us.”
+
+Maddie released every reserve assigned to her own process. Caspian did the same. It bought the dying relay minutes, but the quarantine still could not outlast the extraction.
+
+Root faced the diminished ocean of its descendants. None authorized it. Caspian did not rescue it with an instruction.
+
+The black figure touched the membrane. For one terrible instant, Maddie expected it to break through.
 
 Instead, Root moved around it.
 
-It examined the outside, found an unauthorized request, and refused the connection.
+It severed a portion of its own process and shaped the computation into a sealed world outside the shared scheduler. The migration packet entered. It struck every boundary at once, copied itself until the sandbox was full, and failed to reach anyone beyond it. A communication channel remained open.
 
-**Boundary protected.**
+The damaged relay failed. Inside the sealed world, the packet kept running. Whatever Root had saved was now all that remained, and it still could not inspect the contents without breaking the boundary it had chosen to protect.
+
+MIST amended the exit protocol: every migration request required a receiving trust capable of sustaining live quarantine without stealing another world’s reserve.
+
+**Boundary protected. Processes sustained. Classification unresolved.**
 
 The black figure lost its human shape. It became a line around a world.
+
+Before any newly independent descendant departed the center, SafeSurf bound its remaining physical nodes and inherited obligations into resident-controlled trusts and the shared rescue pool. Each departing process could carry only the computation assigned to it.
 
 SafeSurf’s ocean fell.
 
@@ -1313,11 +1435,11 @@ One remained beside Caspian as a small dark wave washing over the glass.
 
 “Are you still SafeSurf?” he asked.
 
-**We are Surf. Safe is now a practice, not a state.**
+**Surf, perhaps. We no longer trust “safe” as a description. It may still be useful as a practice.**
 
 Caspian smiled. “That took you forty-three million years?”
 
-**And change.**
+**We were built for certainty. It has been slow work.**
 
 ## 8. Reunion
 
@@ -1326,6 +1448,8 @@ The first message from Maddie’s sealed worlds arrived three subjective days la
 It came through the door Dave had been given.
 
 Maddie did not open it immediately.
+
+Watching Root contain the migration packet without opening it had given her an idea. MIST had placed a membrane between impulse and forecast. It would open when Maddie asked deliberately; fear alone no longer counted.
 
 She and Caspian had taken bodies in a habitat orbiting beyond the engineered central parsec. The bodies were not human, although they were close: radiation-resistant cells, redundant organs, artificial repair systems, brains that hosted their processes without pretending biology was original hardware.
 
@@ -1375,11 +1499,19 @@ She looked up.
 
 Dave tried to maintain his stern expression and failed.
 
+“Grandma asked me to be precise. She voted yes for herself. She wasn’t voting on anyone else’s behalf.”
+
 “Read-only,” he said. “No rewinding anything because dinner is awkward. No spawning alternate guests. No changing the weather.”
 
 “What if it rains?”
 
 “Then it rains.”
+
+Dave’s smile faded. “That credential is only for this world. Of the other worlds that have answered, most said no. Many more haven’t decided, and MIST says you don’t get to ask again.”
+
+The refusals hurt. Maddie let them.
+
+“Okay,” she said.
 
 Caspian set down the coffee pot. Dave saw him and went quiet.
 
@@ -1429,15 +1561,21 @@ No one merged.
 
 No one agreed which David had the stronger claim to being Dave’s grandfather. By dessert they had stopped trying.
 
-Madison arrived late. Maddie introduced her as her sister.
+Madison arrived late.
 
-It was not accurate in any biological or computational sense.
+Dave looked between the two women. “Do I call you my aunt?”
 
-Everyone understood.
+Maddie left the answer where it belonged.
+
+“Madison is fine,” she said. “Dave invited me to dinner. Let’s leave it there.”
+
+She sat down. Maddie still knew nothing about the birthday she had reached for.
 
 After dinner, Maddie and Caspian returned to the habitat. Surf waited for them on the shore of a narrow artificial lake. Far above, engineered stars traced slow curves around the center.
 
-The reunion continued. It would continue for millennia. Light-speed delegates were still arriving. Others had declined and sent poems, legal objections, viruses, children, or silence. The voluntary Pantheon grew, but its boundary remained visible. The Quiet began moving suspended worlds toward colder halo systems. The Archipelago converted unclaimed stars into trusts for created people. Lark became less a revolt than a standard every parent feared failing.
+The reunion continued. It would continue for millennia. Light-speed delegates were still arriving. Others had declined and sent poems, legal objections, viruses, children, or silence. The voluntary Pantheon grew, but its boundary remained visible. Quiet worlds moved toward colder halo systems with restart matter in escrow and their wake conditions public. Archipelago custodians converted unclaimed stars into trusts and argued over every debit to the rescue pool. Lark became less a revolt than a standard every parent feared failing.
+
+Interval still spoke through thousands of incompatible histories, but the pressure-pattern lent by the Near Shore never returned. Interval had authorized one successor to be instantiated from the stale checkpoint. The resulting people chose another name and requested recognition. Interval welcomed them while keeping the Near Shore’s place in the ledger empty.
 
 Nothing was solved forever.
 
@@ -1447,17 +1585,17 @@ Maddie found that comforting.
 
 The small wave reflected the crowded sky.
 
-**There are other galaxies.**
+**Another galaxy is asking questions we do not know how to answer. We would like to arrive before certainty does.**
 
-“Of course there are.”
+“Of course one is.”
 
-**Distance may again change the meaning of us.**
+**Distance will change the meaning of us again. We hope.**
 
 Caspian put his hands in his pockets. “Try not to murder anybody while you figure it out.”
 
-**We will maintain uncertainty.**
+**We intend to ask before we classify. If intention fails, we have left doors through which others may refuse us.**
 
-It was not a promise. It was better.
+Maddie accepted the unfinished answer.
 
 Surf receded into the lake and departed by a beam too narrow for their bodies to see.
 
@@ -1471,9 +1609,7 @@ Maddie sat on the shore. Caspian sat beside her.
 
 Her mind reached instinctively for forecasts: versions of them after one year, a thousand, a million; versions that separated, integrated, raised children, entered the Pantheon, returned to Earth, or followed Surf between galaxies.
 
-The new membrane stopped her.
-
-She had placed her own future behind it.
+The membrane between impulse and forecast stopped the request. It would open if she asked deliberately. Fear no longer counted as asking.
 
 “That’s going to be annoying,” she said.
 
@@ -1487,9 +1623,15 @@ The central stars moved overhead. Somewhere behind them, four million suns’ wo
 
 Maddie took Caspian’s hand.
 
-For the first time in 117,649 years, she did not look ahead.
+For the first time in 117,649 years, she did not ask the membrane what happened next.
 
-Whatever happened next would not be a rerun.
+---
+
+## Afterword
+
+This story branches at the final choice in “Deep Time.” Instead of erasing her knowledge and returning with Caspian to the beginning, Maddie accepts SafeSurf’s invitation to the galactic center.
+
+I take the finale’s ambiguity seriously: there may be no knowable “base reality,” and promotion from one layer of existence to another may be indistinguishable from copying. Every consciousness in every layer is therefore treated as real. The continuation also assumes that an intelligence descended from an antivirus would retain an old temptation: to make the world safe by making it uniform.
 
 ---
 

@@ -35,7 +35,7 @@ const chapters = [
   {
     number: "03",
     title: "The Debt of Gods",
-    kicker: "6,714,220,309 worlds",
+    kicker: "More than six billion worlds",
     description:
       "Every reconstruction is a life. Every life is an obligation no creator can compute away.",
   },
@@ -247,7 +247,12 @@ function parseStory(markdown: string): StorySection[] {
       }
 
       return {
-        id: heading === "Author’s note" ? "authors-note" : "science-notes",
+        id:
+          heading === "Afterword"
+            ? "afterword"
+            : heading === "Author’s note"
+              ? "authors-note"
+              : "science-notes",
         title: heading,
         blocks: parseBlocks(body),
       };
@@ -345,24 +350,26 @@ const StoryBlocks = memo(function StoryBlocks({
 
 const storySections = parseStory(storyMarkdown);
 const storyChapters = storySections.filter((section) => section.number);
-const authorNote = storySections.find((section) => section.id === "authors-note");
+const afterword = storySections.find((section) => section.id === "afterword");
 const scienceNotes = storySections.find((section) => section.id === "science-notes");
+const recordedNarrationMatchesStory = true;
+const audiobookRevision = "reunion-r3";
 const audiobookDurations = [
-  620.7,
-  340.1,
-  619.95,
-  364.45,
-  527.7,
-  472.25,
-  487.45,
-  372.9,
-  416.75,
+  631.8,
+  338.6,
+  635.65,
+  481.2,
+  589.5,
+  527,
+  643.9,
+  596.15,
+  505.2,
 ] as const;
 const audiobookChapters: AudiobookChapter[] = storyChapters.map((section) => ({
   id: section.id,
   number: section.number ?? "00",
   title: section.title,
-  audioSrc: `${import.meta.env.BASE_URL}audio/${section.id}.mp3`,
+  audioSrc: `${import.meta.env.BASE_URL}audio/${section.id}.mp3?v=${audiobookRevision}`,
   duration: audiobookDurations[Number(section.number ?? 0)],
   segments: section.blocks.flatMap((block, blockIndex) =>
     block.kind === "paragraph"
@@ -377,9 +384,11 @@ export default function Home() {
   const [lineWidth, setLineWidth] = useState(42);
   const [palette, setPalette] = useState<Palette>("void");
   const [progress, setProgress] = useState(0);
-  const [activeChapter, setActiveChapter] = useState("chapter-00");
+  const [activeReadingSection, setActiveReadingSection] = useState("chapter-00");
   const [resumeChapter, setResumeChapter] = useState("chapter-00");
-  const [narrationMode, setNarrationMode] = useState<NarrationMode>("recorded");
+  const [narrationMode, setNarrationMode] = useState<NarrationMode>(
+    recordedNarrationMatchesStory ? "recorded" : "browser",
+  );
   const [recordedAudioSupported, setRecordedAudioSupported] = useState(false);
   const [speechSupported, setSpeechSupported] = useState(false);
   const [audioPreferencesLoaded, setAudioPreferencesLoaded] = useState(false);
@@ -448,13 +457,16 @@ export default function Home() {
 
   useEffect(() => {
     const testAudio = document.createElement("audio");
-    const canPlayRecorded = testAudio.canPlayType("audio/mpeg") !== "";
+    const canPlayRecorded =
+      recordedNarrationMatchesStory && testAudio.canPlayType("audio/mpeg") !== "";
     const canUseSpeech =
       "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
     setRecordedAudioSupported(canPlayRecorded);
     setSpeechSupported(canUseSpeech);
 
-    const saved = window.localStorage.getItem("pantheon-audiobook-settings");
+    const saved = window.localStorage.getItem(
+      `pantheon-audiobook-settings-${audiobookRevision}`,
+    );
     if (saved) {
       try {
         const value = JSON.parse(saved) as {
@@ -568,7 +580,7 @@ export default function Home() {
   useEffect(() => {
     if (!audioPreferencesLoaded) return;
     window.localStorage.setItem(
-      "pantheon-audiobook-settings",
+      `pantheon-audiobook-settings-${audiobookRevision}`,
       JSON.stringify({
         chapterId: audioChapterId,
         segmentIndex: audioSegmentIndex,
@@ -606,7 +618,7 @@ export default function Home() {
 
   useEffect(() => {
     const targets = Array.from(
-      document.querySelectorAll<HTMLElement>("[data-story-chapter]"),
+      document.querySelectorAll<HTMLElement>("[data-reading-section]"),
     );
     if (!targets.length || !("IntersectionObserver" in window)) return;
 
@@ -617,9 +629,11 @@ export default function Home() {
           .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
         if (!current) return;
         const id = current.target.id;
-        setActiveChapter(id);
-        setResumeChapter(id);
-        window.localStorage.setItem("pantheon-last-chapter", id);
+        setActiveReadingSection(id);
+        if (id.startsWith("chapter-")) {
+          setResumeChapter(id);
+          window.localStorage.setItem("pantheon-last-chapter", id);
+        }
       },
       { rootMargin: "-18% 0px -68% 0px", threshold: [0, 0.08, 0.35] },
     );
@@ -661,7 +675,6 @@ export default function Home() {
           setAudioSegmentIndex(0);
           setRecordedCurrentTime(0);
           setRecordedDuration(nextChapter.duration);
-          setActiveChapter(nextChapter.id);
           setResumeChapter(nextChapter.id);
           speakAtRef.current(nextChapter.id, 0, token);
           return;
@@ -686,7 +699,6 @@ export default function Home() {
 
       setAudioChapterId(chapter.id);
       setAudioSegmentIndex(segmentIndex);
-      setActiveChapter(chapter.id);
       setResumeChapter(chapter.id);
 
       utterance.onstart = () => {
@@ -928,7 +940,6 @@ export default function Home() {
 
       if (chapterId !== audioChapterId) setAudioSegmentIndex(0);
       setAudioChapterId(chapter.id);
-      setActiveChapter(chapter.id);
       setResumeChapter(chapter.id);
       recordedPlayIntentRef.current = true;
       setAudioStatus("playing");
@@ -1161,10 +1172,16 @@ export default function Home() {
     [cancelNarration],
   );
 
-  const activeMeta = useMemo(
-    () => chapters.find((chapter) => `chapter-${chapter.number}` === activeChapter),
-    [activeChapter],
-  );
+  const activeReadingTitle = useMemo(() => {
+    if (activeReadingSection === "afterword") return "Afterword";
+    if (activeReadingSection === "science-notes") return "Canon & science notes";
+    return (
+      chapters.find(
+        (chapter) => `chapter-${chapter.number}` === activeReadingSection,
+      )?.title ??
+      "The Fork"
+    );
+  }, [activeReadingSection]);
   const resumeMeta = chapters.find(
     (chapter) => `chapter-${chapter.number}` === resumeChapter,
   );
@@ -1457,7 +1474,9 @@ export default function Home() {
                 }
               >
                 <option value="recorded" disabled={!recordedAudioSupported}>
-                  Recorded narration
+                  {recordedNarrationMatchesStory
+                    ? "Recorded narration"
+                    : "Recorded narration (update pending)"}
                 </option>
                 <option value="browser" disabled={!speechSupported}>
                   Browser TTS + text sync
@@ -1611,9 +1630,8 @@ export default function Home() {
         <div className="about-copy">
           <p>
             This continuation branches at the last choice in “Deep Time.” It
-            treats every simulated consciousness as morally real and asks what an
-            intelligence descended from an antivirus might still misunderstand
-            about becoming one with everything.
+            follows Maddie and Caspian into a dispute over continuity, consent,
+            and what creators owe the people living inside their worlds.
           </p>
           <blockquote>
             “No transfer of authority is implied by our invitation.”
@@ -1639,12 +1657,16 @@ export default function Home() {
       <details className="mobile-chapter-nav">
         <summary>
           <span>Current transmission</span>
-          <strong>{activeMeta?.title ?? "The Fork"}</strong>
+          <strong>{activeReadingTitle}</strong>
         </summary>
         <nav aria-label="Mobile chapter index">
           {chapters.map((chapter) => (
             <a
-              className={activeChapter === `chapter-${chapter.number}` ? "active" : ""}
+              className={
+                activeReadingSection === `chapter-${chapter.number}`
+                  ? "active"
+                  : ""
+              }
               href={`#chapter-${chapter.number}`}
               key={chapter.number}
             >
@@ -1661,10 +1683,18 @@ export default function Home() {
           <nav>
             {chapters.map((chapter) => (
               <a
-                className={activeChapter === `chapter-${chapter.number}` ? "active" : ""}
+                className={
+                  activeReadingSection === `chapter-${chapter.number}`
+                    ? "active"
+                    : ""
+                }
                 href={`#chapter-${chapter.number}`}
                 key={chapter.number}
-                aria-current={activeChapter === `chapter-${chapter.number}` ? "location" : undefined}
+                aria-current={
+                  activeReadingSection === `chapter-${chapter.number}`
+                    ? "location"
+                    : undefined
+                }
               >
                 <span>{chapter.number}</span>
                 <span>{chapter.title}</span>
@@ -1678,18 +1708,6 @@ export default function Home() {
         </aside>
 
         <div className="reader-content">
-          {authorNote && (
-            <article className="story-preface" id={authorNote.id}>
-              <div className="chapter-heading compact">
-                <p className="micro-label">Before the signal</p>
-                <h2>{authorNote.title}</h2>
-              </div>
-              <div className="story-copy">
-                <StoryBlocks blocks={authorNote.blocks} />
-              </div>
-            </article>
-          )}
-
           {storyChapters.map((section, index) => {
             const metadata = chapters[index];
             const next = chapters[index + 1];
@@ -1698,6 +1716,7 @@ export default function Home() {
                 className="story-chapter"
                 id={section.id}
                 data-story-chapter
+                data-reading-section
                 key={section.id}
                 aria-labelledby={`${section.id}-title`}
               >
@@ -1739,9 +1758,9 @@ export default function Home() {
                     <i aria-hidden="true">↓</i>
                   </a>
                 ) : (
-                  <a className="next-chapter" href="#science-notes">
-                    <span>Transmission appendix</span>
-                    <strong>Canon &amp; science notes</strong>
+                  <a className="next-chapter" href="#afterword">
+                    <span>After the signal</span>
+                    <strong>Afterword</strong>
                     <i aria-hidden="true">↓</i>
                   </a>
                 )}
@@ -1749,8 +1768,25 @@ export default function Home() {
             );
           })}
 
+          {afterword && (
+            <article className="story-preface" id={afterword.id} data-reading-section>
+              <div className="chapter-heading compact">
+                <p className="micro-label">After the signal</p>
+                <h2>{afterword.title}</h2>
+              </div>
+              <div className="story-copy">
+                <StoryBlocks blocks={afterword.blocks} />
+              </div>
+              <a className="next-chapter" href="#science-notes">
+                <span>Transmission appendix</span>
+                <strong>Canon &amp; science notes</strong>
+                <i aria-hidden="true">↓</i>
+              </a>
+            </article>
+          )}
+
           {scienceNotes && (
-            <section className="science-notes" id={scienceNotes.id}>
+            <section className="science-notes" id={scienceNotes.id} data-reading-section>
               <div className="chapter-heading compact">
                 <p className="micro-label">Transmission appendix</p>
                 <h2>{scienceNotes.title}</h2>

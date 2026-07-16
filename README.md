@@ -4,11 +4,11 @@ This folder contains the complete source for the cinematic nine-chapter reader. 
 
 ## Audiobook mode
 
-The **Listen** controls use the recorded chapter narration in `public/audio/` by default. The player includes play/pause, chapter navigation, time-based scrubbing, playback speed, automatic chapter advancement, and a saved listening position.
+The **Listen** controls use the revised recorded chapter narration in `public/audio/` by default. The player includes play/pause, chapter navigation, time-based scrubbing, playback speed, automatic chapter advancement, and a saved listening position.
 
-The **Source** menu also keeps the original **Browser TTS + text sync** mode. That fallback uses the visitor’s installed speech-synthesis voices and retains sentence seeking, sentence highlighting, voice selection, and follow-text mode. Its available voices and sound quality depend on the browser and operating system.
+The **Source** menu also keeps **Browser TTS + text sync** as a fallback. It uses the visitor’s installed speech-synthesis voices and retains sentence seeking, sentence highlighting, voice selection, and follow-text mode. Its available voices and sound quality depend on the browser and operating system.
 
-The nine deployable narration files are mono 96 kbps MP3s totaling about 48.3 MiB. The lossless WAV files in `narration audio/` are local masters only: Git ignores that folder, Vite does not deploy it, and it should not be uploaded to GitHub.
+The nine deployable narration files are mono 24 kHz, 96 kbps MP3s totaling about 56.7 MiB. For a future narration revision, replace `public/audio/chapter-00.mp3` through `chapter-08.mp3`, update `audiobookDurations`, and increment `audiobookRevision` in `src/App.tsx`. The lossless WAV files in `narration audio/` are local masters only: Git ignores that folder, Vite does not deploy it, and it should not be uploaded to GitHub.
 
 ## Publish on GitHub Pages
 
@@ -51,10 +51,12 @@ The generated static site is placed in `dist/`.
 ## Where to edit things
 
 - `src/story.ts` — the complete sequel text
+- `azure-speech-studio-chapters.txt` — paste-ready narration text for all nine chapters
+- `scripts/export-azure-chapters.mjs` — regenerates that narration text after story edits
 - `src/App.tsx` — layout, chapter data, reader controls, and interactions
 - `src/styles.css` — the full visual design
 - `src/assets/hero-black-hole.png` — hero artwork
-- `public/audio/chapter-00.mp3` through `chapter-08.mp3` — deployable narration
+- `public/audio/chapter-00.mp3` through `chapter-08.mp3` — deployable recorded narration
 - `public/favicon.svg` — browser icon
 - `.github/workflows/deploy-pages.yml` — automatic GitHub Pages deployment
 
